@@ -281,5 +281,115 @@
 .samuel_bottom h3{
 padding-top: 50px;
 }
+.runor_section{
+    font-family: Roboto, sans-serif;
+    background-image: url(images/bg-newsletter.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.background_white{
+    background-color: white;
+}
+.width_80{
+    width: 80%;
+    margin: auto;
+}
+.ronor_read_view{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.runor_read_h4{
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.runor_view_all{
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.runor_blog_posts{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+.runor_3_card{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+}
+.runor_3_card img{
+    width: 100%;
+    height: auto;
+}
+.runor_3_card span{
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.runor_3_card h3{
+    font-size: 1.4rem;
+    margin: 10px 0;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.runor_3_card p{
+    font-size: 0.8rem;
+}
+
+.sponsors_icons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 0px;
+}
 
 
+
+
+
+
+
+
+
+
+
+.runor_newsletter_signup{
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 100px;
+    text-align: center;
+}
+.runor_newsletter_signup h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: white;
+
+}
+.runor_newsletter_signup input{
+    margin: auto;
+    width: 80%;
+    padding: 15px;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: 20px;
+}
+.runor_newsletter_signup button{
+    padding: 15px 30px;
+    font-size: 1rem;
+    width: 80%;
+    margin: auto;
+    background-color: #e51616;
+    color: white;
+    border: none;}
